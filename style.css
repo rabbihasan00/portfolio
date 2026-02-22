@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f4f4;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 10px 20px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #1cc88a;
+}
+
+nav button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+header {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(90deg, #4e73df, #1cc88a);
+    color: white;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+header p {
+    font-weight: 500;
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: #333;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1cc88a;
+    color: white;
+}
+
+/* Education Cards */
+.edu-item {
+    background: #eee;
+    padding: 12px 15px;   /* compact padding */
+    margin: 10px auto;    /* compact margin */
+    width: 85%;
+    border-radius: 10px;
+    text-align: left;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s ease-in-out;
+}
+
+.edu-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.dark .edu-item {
+    background: #333;
+    color: white;
+}
+
+#projects p {
+    background: #eee;
+    padding: 10px;
+    margin: 10px auto;
+    width: 250px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+#projects p:hover {
+    background: #1cc88a;
+    color: white;
+}
+
+.dark #projects p {
+    background: #444;
+}
+
+/* Dark Mode */
+.dark {
+    background: #111;
+    color: white;
+}
+
+.dark nav {
+    background: black;
+}
+
+.dark section {
+    background: #222;
+}
+
+.dark .btn {
+    background: #1cc88a;
+    color: white;
+}
+
+/* Social Links hover */
+section a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+section a:hover {
+    color: #1cc88a;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: white;
+}
